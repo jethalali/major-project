@@ -1,0 +1,119 @@
+.messages-container {
+    display: flex;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f7;
+  }
+  
+  .sidebar {
+    width: 25%;
+    background: #ffffff;
+    border-right: 1px solid #ddd;
+    padding: 15px;
+    overflow-y: auto;
+  }
+  
+  .sidebar h2 {
+    margin-bottom: 15px;
+    font-size: 18px;
+    color: #333;
+  }
+  
+  .user-item {
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+  }
+  
+  .user-item:hover {
+    background-color: #f0f0f0;
+  }
+  
+  .user-item.active {
+    background-color: #d9eaff;
+    font-weight: bold;
+  }
+  
+  .chat-section {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .chat-header {
+    background-color: #0078ff;
+    color: white;
+    padding: 15px;
+    font-weight: bold;
+    font-size: 16px;
+  }
+  
+  .chat-body {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .chat-message {
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    border-radius: 15px;
+    max-width: 60%;
+    word-wrap: break-word;
+  }
+  
+  .chat-message.sent {
+    background-color: #0078ff;
+    color: white;
+    align-self: flex-end;
+  }
+  
+  .chat-message.received {
+    background-color: #e5e5ea;
+    color: black;
+    align-self: flex-start;
+  }
+  
+  .chat-input {
+    display: flex;
+    padding: 10px;
+    background: #fff;
+    border-top: 1px solid #ddd;
+  }
+  
+  .chat-input input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    outline: none;
+  }
+  
+  .chat-input button {
+    background-color: #0078ff;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 20px;
+    margin-left: 10px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+  }
+  
+  .chat-input button:hover {
+    background-color: #005fcc;
+  }
+  
+  .no-chat {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #888;
+    flex: 1;
+    font-size: 16px;
+  }
+  
